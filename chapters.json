@@ -1,0 +1,57 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Logic and representation"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Propositional logic",
+    "part": "Logic and representation"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · First-order logic",
+    "part": "Logic and representation"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Equality",
+    "part": "Equality and decision procedures"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Decidable problems",
+    "part": "Equality and decision procedures"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Interactive theorem proving",
+    "part": "Proof and limitations"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Limitations",
+    "part": "Proof and limitations"
+  },
+  {
+    "file": "chapters/appendix-1.md",
+    "title": "Appendix 1 · Mathematical background",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-2.md",
+    "title": "Appendix 2 · OCaml made light of",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-3.md",
+    "title": "Appendix 3 · Parsing and printing of formulas",
+    "part": "Appendices"
+  }
+]
